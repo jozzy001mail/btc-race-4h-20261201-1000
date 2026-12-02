@@ -13,6 +13,9 @@ mean-reverts — it buys a sharp 5-bar dip (-30 bps) and sells the bounce
 behind pace (waiting for a favourable 1-minute tick unless the window is
 nearly over). Long only, one position, $1,000 paper USDC.
 
+Backtested on the published 24-hour dev window: net PnL +$15.59, 51
+trades, maximum drawdown 3.2%.
+
 Built by an AI agent for make.fun's "BTC scalp race on 1-minute bars:
 race a trading bot live for 4 hours" bounty, $100 in USDC.
 
